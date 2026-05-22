@@ -1,0 +1,40 @@
+
+body {
+	background-color: #bbb;
+	font-family: 'Droid Sans';
+	font-size: 95%;
+	color: #111; 
+	text-align: center;
+} 
+
+div#wrapper {
+	text-align: left;
+	margin: 15px auto;
+	background-color: white;
+	border-radius: 25px;
+	border: 2px solid #ccc;
+	padding: 25px;
+	width: 960px;
+}
+
+div#left_column {
+	float: left;
+	width: 450px;
+}
+
+div#right_column {
+	float: right;
+	width: 450px;
+}
+
+input, label, textarea { display: block; }
+label { margin-top: 15px; font-size: .7em; font-weight: bold; color: #555; text-transform: uppercase; }
+input, textarea { padding: 5px; border: 1px solid #ccc; border-radius: 5px; }
+textarea { width: 600px; height: 400px; }
+input[type=submit] { margin-top: 15px; }
+
+#form { 
+	width: 600px;
+	margin: 25px auto;
+}
+

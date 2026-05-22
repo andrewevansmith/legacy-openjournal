@@ -1,0 +1,133 @@
+<!doctype html>
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <title>openjournal - dashboard</title>
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/libs/modernizr-2.0.6.min.js"></script>
+</head>
+<body>
+  <div id="container">
+    <header>
+		<nav>
+			<ul class="clearfix">
+				<li>Logout</li>
+				<li>Configuration</li>
+				<li>Appearance</li>
+				<li>Content</li>
+				<li class="current">Dashboard</li>
+			</ul>
+		</nav>
+		<div>
+			<h1>openjournal</h1>
+		</div>
+	</header>
+    <div id="main" role="main"><div class="wrap">
+
+    	<div id="content">
+
+    		<div id="notes">
+    		<!--
+				<div class="popout green">
+					Welcome, Andrew
+				</div>
+			-->
+			</div>
+
+			<section id="icons">
+				<ul class="clearfix">
+					<li>
+						<img src="img/icons/paper&pencil_48.png">
+						<caption>Create Page</caption>
+					</li>
+					<li>
+						<img src="img/icons/paper&pencil_48.png">
+						<caption>Content</caption>
+					</li>
+					<li>
+						<img src="img/icons/navigate_48.png">
+						<caption>Navigation</caption>
+					</li>
+					<li>
+						<img src="img/icons/cd_48.png">
+						<caption>Media</caption>
+					</li>
+					<li>
+						<img src="img/icons/users_two_48.png">
+						<caption>Users</caption>
+					</li>
+					<li>
+						<img src="img/icons/star_48.png">
+						<caption>Networking</caption>
+					</li>
+					<li>
+						<img src="img/icons/pie_chart_48.png">
+						<caption>Statistics</caption>
+					</li>
+					<li>
+						<img src="img/icons/heart_48.png">
+						<caption>Show Love</caption>
+					</li>
+					<li>
+						<img src="img/icons/home_48.png">
+						<caption>Visit Site</caption>
+					</li>
+				</ul>
+			</section>
+		</div>
+
+		<div id="panel">		
+			<section class="box" id="stats">
+				<h3 class="section-title">Statistics</h3>
+				<p>
+					<strong>Total Pageviews:</strong> 568 <br>
+					<strong>Most popular page:</strong> Home <br>
+					<strong>Most used browser:</strong> Firefox 3.6 <br>
+					<strong>Most poular city:</strong> Berea, KY
+				</p>
+			</section>
+			<section class="box" id="users">
+				<h3 class="section-title">Online Users</h3>
+				<p>
+					Sample Editor  <a href="#">(send message)</a><br>
+					Julie Davis  <a href="#">(send message)</a><br>
+					Jan Pearce  <a href="#">(send message)</a><br>
+				</p>
+			</section>
+		</div>
+
+    </div></div><!-- end main -->
+    <footer>
+    	&copy; 2011 - OpenJournal prototype
+    </footer>
+  </div>
+
+  <script src="//ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js"></script>
+  <script>window.jQuery || document.write('<script src="js/libs/jquery-1.6.2.min.js"><\/script>')</script>
+  <script defer src="js/plugins.js">
+
+  </script>
+  <script defer src="js/script.js"></script>
+  <!--[if lt IE 7 ]>
+    <script src="//ajax.googleapis.com/ajax/libs/chrome-frame/1.0.3/CFInstall.min.js"></script>
+    <script>window.attachEvent('onload',function(){CFInstall.check({mode:'overlay'})})</script>
+  <![endif]-->
+  <script>
+  	$('.delete').toggle();
+	$('tr').hover( function() {
+		$(this).children('.controls').children('.delete').fadeToggle(100);
+	});
+
+	$('.popout').click( function() {
+		$(this).fadeOut();
+	});
+  </script>
+</body>
+</html>

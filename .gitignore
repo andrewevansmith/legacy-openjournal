@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.log
+*.tmp
+vendor/
+node_modules/
+media/docs/*
+!media/docs/.gitkeep
+
