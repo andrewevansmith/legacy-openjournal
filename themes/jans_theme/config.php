@@ -2,7 +2,7 @@
 
 	$config = array(
 		'title' => 'Jan Pearce Theme',
-		'author' => 'Andrew Smith',
+		'author' => 'Legacy archive',
 		'description' => 'A simple and minimalistic design for basic websites',
 		'url' => 'jans_theme'	
 	);

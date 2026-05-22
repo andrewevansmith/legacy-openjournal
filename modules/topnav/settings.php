@@ -2,7 +2,7 @@
 
 	$settings = array(
 		'title' => 'Top Navigation',
-		'author' => 'Andrew Smith',
+		'author' => 'Legacy archive',
 		'description' => 'A simple and minimalistic top navigation',
 		'url' => 'topnav'	
 	);

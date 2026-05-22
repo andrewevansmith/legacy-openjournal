@@ -2,7 +2,7 @@
 
 	$config = array(
 		'title' => 'Default',
-		'author' => 'Andrew Smith',
+		'author' => 'Legacy archive',
 		'description' => 'A simple and minimalistic design for basic websites',
 		'url' => ''	
 	);
